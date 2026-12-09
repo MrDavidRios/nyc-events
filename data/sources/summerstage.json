@@ -16,7 +16,26 @@
     "end_time": "22:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-08T12:38:53Z"
+    "last_updated": "2026-12-09T13:59:35Z"
+  },
+  {
+    "id": "summerstage-2027-05-22-madness-mighty-mighty-bosstones",
+    "source_id": "summerstage",
+    "title": "Madness / Mighty Mighty Bosstones",
+    "description": "SummerStage Member Presale: Thursday, December 10 @ 10am Capital One Cardholder Presale: Thursday, December 10 @ 10am General Onsale: Friday, December 11 @ 10am British band Madness is known for their ska-influenced sound, exemplified on iconic records like Absolutely and Mad Not Mad from their more than 40years together as a group. They\u2019ve been awarded Ivor Novello, Brit, and Q awards and continue to be recognized as what The Guardian called \u201ca British pop institution.\u201d Songs like the aforementioned \u201cOur House,\u201d \u201cHouse of Fun,\u201d and the legendary \u201cOne Step Beyond\u201d are foundational hits for a generation of music fans. They\u2019ll be joined at SummerStage by the celebrated Boston ska-punk group Mighty Mighty Bosstones, known for their unstoppable energy and hits like \u201cThe Impression That I Get\u201d and \u201cWhere\u2019d You Go?\u201d",
+    "url": "https://cityparksfoundation.org/events/madness/",
+    "image_url": null,
+    "venue": "Manhattan",
+    "address": null,
+    "category": "outdoor",
+    "tags": [],
+    "start_date": "2027-05-22",
+    "end_date": null,
+    "start_time": "19:00",
+    "end_time": "22:00",
+    "is_free": null,
+    "price_range": null,
+    "last_updated": "2026-12-09T13:59:35Z"
   },
   {
     "id": "summerstage-2027-05-29-odd-mob",
@@ -35,6 +54,6 @@
     "end_time": "22:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-08T12:38:53Z"
+    "last_updated": "2026-12-09T13:59:35Z"
   }
 ]
