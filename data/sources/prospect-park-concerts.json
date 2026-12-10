@@ -1,43 +1,5 @@
 [
   {
-    "id": "prospect-park-concerts-2026-12-09-wednesday-greenmarket-at-bartel-pritchard-square",
-    "source_id": "prospect-park-concerts",
-    "title": "Wednesday Greenmarket at Bartel-Pritchard Square",
-    "description": "Nestled inside Prospect Park\u2019s tree-shaded southwest corner, this much-loved market is where South Slope and Windsor Terrace residents stock up on locally grown staples. The offerings range from a selection of vegetables, fruits, baked goods, plants and flowers to fresh-caught fish and organic baked goods. Learn More For a full calendar of events and a list of sellers, visit the GrowNYC website. Learn about all Nutrition Benefit Programs accepted at GrowNYC Markets",
-    "url": "https://www.prospectpark.org/event/wednesday-greenmarket-at-bartel-pritchard-square/2026-12-09/",
-    "image_url": null,
-    "venue": null,
-    "address": null,
-    "category": "outdoor",
-    "tags": [],
-    "start_date": "2026-12-09",
-    "end_date": null,
-    "start_time": "08:00",
-    "end_time": "14:00",
-    "is_free": null,
-    "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
-  },
-  {
-    "id": "prospect-park-concerts-2026-12-09-grand-army-plaza-menorah-lighting",
-    "source_id": "prospect-park-concerts",
-    "title": "Grand Army Plaza Menorah Lighting",
-    "description": "The Largest Menorah in Brooklyn has been towering over New York since 1985 and is a must on everyone\u2019s calendar, Jews and non-Jews alike. Every night of Chanukah, thousands celebrate with the accompaniment of live music and hot latkes for all. Special gifts are distributed to every child. With the assistance of a 60-foot boom lift, Rabbi Shimon Hecht, accompanied by community leaders, philanthropists and special guests light this humongous Menorah. TLM is a leading symbol of Chanukah, publicly reaffirming the celebration of the Jewish community\u2019s freedom. The Menorah lighting celebration and concert are all free of charge. Learn more on the Chabad of Park Slope website. 1st Night of Chanukah, Friday, December 4 at 3:30 pm 2nd Night of Chanukah, Saturday, December 5 at 7:15 pm 3rd Night of Chanukah, Sunday, December 6 at 4:00 pm LIVE CONCERT. Lighting at 5:00 pm 4th Night of Chanukah, Monday, December 7 at 6:00 pm 5th Night of Chanukah, Tuesday, December 8 at 6:00 pm 6th Night of Chanukah, Wednesday, December 9 at 6:00 pm 7th Night of Chanukah, Thursday, December 10 at 6:00 pm 8th Night of Chanukah, Friday, December 11 at 3:30 pm",
-    "url": "https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-09/",
-    "image_url": null,
-    "venue": null,
-    "address": null,
-    "category": "outdoor",
-    "tags": [],
-    "start_date": "2026-12-09",
-    "end_date": null,
-    "start_time": "18:00",
-    "end_time": "19:30",
-    "is_free": null,
-    "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
-  },
-  {
     "id": "prospect-park-concerts-2026-12-10-winter-corps",
     "source_id": "prospect-park-concerts",
     "title": "Winter Corps",
@@ -54,7 +16,7 @@
     "end_time": "13:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-10-sexual-health-mobile-medical-unit",
@@ -73,7 +35,7 @@
     "end_time": "15:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-10-grand-army-plaza-menorah-lighting",
@@ -92,7 +54,7 @@
     "end_time": "19:30",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-11-grand-army-plaza-menorah-lighting",
@@ -111,7 +73,7 @@
     "end_time": "17:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-12-greenmarket-at-grand-army-plaza",
@@ -130,7 +92,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-12-introduction-to-birdwatching-outings",
@@ -149,7 +111,7 @@
     "end_time": "12:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-12-urban-park-rangers-puppet-making-and-puppet-show",
@@ -168,7 +130,7 @@
     "end_time": "12:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-12-skate-with-santa-at-lakeside",
@@ -187,7 +149,7 @@
     "end_time": "12:45",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-12-skate-with-santa-at-lakeside",
@@ -206,7 +168,7 @@
     "end_time": "14:45",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-13-sunday-greenmarket-at-bartel-pritchard-square",
@@ -225,7 +187,7 @@
     "end_time": "14:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-13-skate-with-santa-at-lakeside",
@@ -244,7 +206,7 @@
     "end_time": "12:45",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-13-skate-with-santa-at-lakeside",
@@ -263,7 +225,7 @@
     "end_time": "14:45",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-14-sexual-health-mobile-medical-unit",
@@ -282,7 +244,7 @@
     "end_time": "15:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-16-wednesday-greenmarket-at-bartel-pritchard-square",
@@ -301,7 +263,7 @@
     "end_time": "14:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-16-lawn-and-field-care-volunteering",
@@ -320,7 +282,7 @@
     "end_time": "12:30",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-17-winter-corps",
@@ -339,7 +301,7 @@
     "end_time": "13:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-17-sexual-health-mobile-medical-unit",
@@ -358,7 +320,7 @@
     "end_time": "15:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-19-greenmarket-at-grand-army-plaza",
@@ -377,7 +339,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-19-introduction-to-birdwatching-outings",
@@ -396,7 +358,7 @@
     "end_time": "12:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-19-skate-with-santa-at-lakeside",
@@ -415,7 +377,7 @@
     "end_time": "12:45",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-19-skate-with-santa-at-lakeside",
@@ -434,7 +396,7 @@
     "end_time": "14:45",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-20-sunday-greenmarket-at-bartel-pritchard-square",
@@ -453,7 +415,7 @@
     "end_time": "14:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-20-skate-with-santa-at-lakeside",
@@ -472,7 +434,7 @@
     "end_time": "12:45",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-20-skate-with-santa-at-lakeside",
@@ -491,7 +453,7 @@
     "end_time": "14:45",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-21-sexual-health-mobile-medical-unit",
@@ -510,7 +472,7 @@
     "end_time": "15:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-21-holiday-week-adult-youth-tennis-programs",
@@ -529,7 +491,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-22-holiday-week-adult-youth-tennis-programs",
@@ -548,7 +510,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-23-wednesday-greenmarket-at-bartel-pritchard-square",
@@ -567,6 +529,44 @@
     "end_time": "14:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-09T13:59:36Z"
+    "last_updated": "2026-12-10T16:12:26Z"
+  },
+  {
+    "id": "prospect-park-concerts-2026-12-23-holiday-week-adult-youth-tennis-programs",
+    "source_id": "prospect-park-concerts",
+    "title": "Holiday Week Adult & Youth Tennis Programs",
+    "description": "Warm up on the courts this holiday season at the Prospect Park Tennis Center! During holiday week, the Tennis Center offers intensive group instruction for adults and children of all levels of experience. Our accomplished staff of tennis professionals gives players personal attention while they acquire game fundamentals and increase their skill level. Register for Adult Holiday Program Register for Youth Holiday Program Players must register in advance. For questions, please email kmichaud@prospectpark.org or nliverpool@prospectpark.org. Full payment is required to reserve a place. 10% sibling discount for each additional child enrolled. 48-hour advanced notice required to cancel reservations.",
+    "url": "https://www.prospectpark.org/event/holiday-week-adult-youth-tennis-programs/2026-12-23/",
+    "image_url": null,
+    "venue": null,
+    "address": null,
+    "category": "outdoor",
+    "tags": [],
+    "start_date": "2026-12-23",
+    "end_date": null,
+    "start_time": "13:00",
+    "end_time": "16:00",
+    "is_free": null,
+    "price_range": null,
+    "last_updated": "2026-12-10T16:12:26Z"
+  },
+  {
+    "id": "prospect-park-concerts-2026-12-24-winter-corps",
+    "source_id": "prospect-park-concerts",
+    "title": "Winter Corps",
+    "description": "Join Prospect Park Alliance every Thursday from early December through the end of March for Winter Corps, a special seasonal volunteer program! Volunteers will assist with raking, light shoveling, litter pickup and other landscaping projects throughout the park. The group meets at a different location each week. All volunteers who RSVP will receive a reminder email with that week\u2019s meeting location before the event. Appropriate for adults only. Please watch for last-minute cancellations due to winter weather conditions, including extreme cold and heavy snowfall. Register Today For more information, call (929) 888-6826.",
+    "url": "https://www.prospectpark.org/event/winter-corps-5/2026-12-24/",
+    "image_url": null,
+    "venue": null,
+    "address": null,
+    "category": "outdoor",
+    "tags": [],
+    "start_date": "2026-12-24",
+    "end_date": null,
+    "start_time": "10:00",
+    "end_time": "13:00",
+    "is_free": null,
+    "price_range": null,
+    "last_updated": "2026-12-10T16:12:26Z"
   }
 ]
