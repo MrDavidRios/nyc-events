@@ -1,24 +1,5 @@
 [
   {
-    "id": "prospect-park-concerts-2026-12-22-holiday-week-adult-youth-tennis-programs",
-    "source_id": "prospect-park-concerts",
-    "title": "Holiday Week Adult & Youth Tennis Programs",
-    "description": "Warm up on the courts this holiday season at the Prospect Park Tennis Center! During holiday week, the Tennis Center offers intensive group instruction for adults and children of all levels of experience. Our accomplished staff of tennis professionals gives players personal attention while they acquire game fundamentals and increase their skill level. Register for Adult Holiday Program Register for Youth Holiday Program Players must register in advance. For questions, please email kmichaud@prospectpark.org or nliverpool@prospectpark.org. Full payment is required to reserve a place. 10% sibling discount for each additional child enrolled. 48-hour advanced notice required to cancel reservations.",
-    "url": "https://www.prospectpark.org/event/holiday-week-adult-youth-tennis-programs/2026-12-22/",
-    "image_url": null,
-    "venue": null,
-    "address": null,
-    "category": "outdoor",
-    "tags": [],
-    "start_date": "2026-12-22",
-    "end_date": null,
-    "start_time": "13:00",
-    "end_time": "16:00",
-    "is_free": null,
-    "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
-  },
-  {
     "id": "prospect-park-concerts-2026-12-23-wednesday-greenmarket-at-bartel-pritchard-square",
     "source_id": "prospect-park-concerts",
     "title": "Wednesday Greenmarket at Bartel-Pritchard Square",
@@ -35,7 +16,7 @@
     "end_time": "14:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-23-holiday-week-adult-youth-tennis-programs",
@@ -54,7 +35,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-24-winter-corps",
@@ -73,7 +54,7 @@
     "end_time": "13:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-24-sexual-health-mobile-medical-unit",
@@ -92,7 +73,7 @@
     "end_time": "15:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-26-holiday-tree-drop-off-in-prospect-park",
@@ -111,7 +92,7 @@
     "end_time": null,
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-26-greenmarket-at-grand-army-plaza",
@@ -130,7 +111,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-26-winter-holiday-clinic",
@@ -149,7 +130,7 @@
     "end_time": "11:50",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-26-birds-of-a-feather-count-together-a-family-winter-bird-count",
@@ -168,7 +149,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-26-urban-park-rangers-animal-tracking",
@@ -187,7 +168,7 @@
     "end_time": "14:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-27-sunday-greenmarket-at-bartel-pritchard-square",
@@ -206,7 +187,7 @@
     "end_time": "14:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-27-birds-of-a-feather-count-together-a-family-winter-bird-count",
@@ -225,7 +206,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-28-winter-holiday-clinic",
@@ -244,7 +225,7 @@
     "end_time": "11:50",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-28-sexual-health-mobile-medical-unit",
@@ -263,7 +244,7 @@
     "end_time": "15:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-28-holiday-week-adult-youth-tennis-programs",
@@ -282,7 +263,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-29-winter-holiday-clinic",
@@ -301,7 +282,7 @@
     "end_time": "11:50",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-29-holiday-week-adult-youth-tennis-programs",
@@ -320,7 +301,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-30-wednesday-greenmarket-at-bartel-pritchard-square",
@@ -339,7 +320,7 @@
     "end_time": "14:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-30-winter-holiday-clinic",
@@ -358,7 +339,7 @@
     "end_time": "11:50",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-30-holiday-week-adult-youth-tennis-programs",
@@ -377,7 +358,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-31-winter-corps",
@@ -396,7 +377,7 @@
     "end_time": "13:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-31-sexual-health-mobile-medical-unit",
@@ -415,7 +396,7 @@
     "end_time": "15:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-31-winter-recess-in-prospect-park",
@@ -434,7 +415,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-31-new-years-eve-celebration-in-prospect-park",
@@ -453,7 +434,7 @@
     "end_time": "22:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-01-winter-recess-in-prospect-park",
@@ -472,7 +453,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-02-greenmarket-at-grand-army-plaza",
@@ -491,7 +472,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-02-introduction-to-birdwatching-outings",
@@ -510,7 +491,7 @@
     "end_time": "12:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-02-winter-recess-in-prospect-park",
@@ -529,7 +510,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-03-birdwatching-first-sunday-outings",
@@ -548,7 +529,7 @@
     "end_time": "13:30",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-03-winter-recess-in-prospect-park",
@@ -567,6 +548,25 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-22T08:16:23Z"
+    "last_updated": "2026-12-23T08:05:57Z"
+  },
+  {
+    "id": "prospect-park-concerts-2027-01-03-winter-tea-in-prospect-park",
+    "source_id": "prospect-park-concerts",
+    "title": "Winter Tea in Prospect Park",
+    "description": "Join Tea Arts & Culture and Prospect Park Alliance to welcome 2027 at the Boathouse in Brooklyn\u2019s Backyard! In the quiet of winter, we find space to reflect and rest, the ground from which new growth begins. As the new year begins, join us in our beloved Prospect Park for an afternoon of tea, sound, poetry, and connection. RSVP Want to volunteer to help with the event? Sign up today to volunteer at Winter Tea! What\u2019s Planned for Our Winter Tea Experience Nature Walk through the Nature Trails by the boathouse Led by Prospect Park Alliance staff, starting at 2 pm. Sound Performances by A Space for Sound (Rena Anakwe), Omar Ahmad, and MA & Testu. The performances explore listening as a way of turning inward and connecting more deeply with one another. Odes to Common Things Poetry Writing with Robin Lampman Participate in our ongoing community art project, Odes to Common Things, through poetry writing to reflect on our shared experiences and this moment. Ikebana Installation by Flower Heart Alliance. Experience the beauty of nature through the flower arrangement created for this gathering. Fireside Conversations and Tea with our community members Gather around the outdoor fire to enjoy tea, conversations, and the serenity of the winter park. Please bring your own cup and a cushion if you prefer to sit on the floor comfortably, as chairs and cushions may not be guaranteed. Please note that this is a free event with limited space and registration is required.",
+    "url": "https://www.prospectpark.org/event/winter-tea-in-prospect-park-4/",
+    "image_url": null,
+    "venue": null,
+    "address": null,
+    "category": "outdoor",
+    "tags": [],
+    "start_date": "2027-01-03",
+    "end_date": null,
+    "start_time": "14:00",
+    "end_time": "17:00",
+    "is_free": null,
+    "price_range": null,
+    "last_updated": "2026-12-23T08:05:57Z"
   }
 ]
