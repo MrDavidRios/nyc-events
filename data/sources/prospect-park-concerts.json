@@ -16,83 +16,7 @@
     "end_time": null,
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
-  },
-  {
-    "id": "prospect-park-concerts-2026-12-26-greenmarket-at-grand-army-plaza",
-    "source_id": "prospect-park-concerts",
-    "title": "Greenmarket at Grand Army Plaza",
-    "description": "At what other market can you do all your food shopping, sample local wine and explore Brooklyn\u2019s favorite park? Established in 1989, the Grand Army Plaza greenmarket is the flagship Brooklyn market. EBT/Food Stamps and WIC & Senior FMNP coupons accepted year-round. Learn More For a full calendar of events and a list of sellers, visit the GrowNYC website. Learn about all Nutrition Benefit Programs accepted at GrowNYC Markets.",
-    "url": "https://www.prospectpark.org/event/greenmarket-at-grand-army-plaza-2/2026-12-26/",
-    "image_url": null,
-    "venue": null,
-    "address": null,
-    "category": "outdoor",
-    "tags": [],
-    "start_date": "2026-12-26",
-    "end_date": null,
-    "start_time": "08:00",
-    "end_time": "16:00",
-    "is_free": null,
-    "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
-  },
-  {
-    "id": "prospect-park-concerts-2026-12-26-winter-holiday-clinic",
-    "source_id": "prospect-park-concerts",
-    "title": "Winter Holiday Clinic",
-    "description": "Make the most of your winter break with four days of skating, skill-building, and fun at the LeFrak Center at Lakeside in Prospect Park! Our Winter Holiday Break Clinic is a great opportunity for skaters to develop their skills, build confidence, and enjoy time on the ice in a fun and supportive environment. Sign Up",
-    "url": "https://www.prospectpark.org/event/winter-holiday-clinic/2026-12-26/",
-    "image_url": null,
-    "venue": null,
-    "address": null,
-    "category": "outdoor",
-    "tags": [],
-    "start_date": "2026-12-26",
-    "end_date": null,
-    "start_time": "10:00",
-    "end_time": "11:50",
-    "is_free": null,
-    "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
-  },
-  {
-    "id": "prospect-park-concerts-2026-12-26-birds-of-a-feather-count-together-a-family-winter-bird-count",
-    "source_id": "prospect-park-concerts",
-    "title": "Birds of a Feather, Count Together! A Family Winter Bird Count",
-    "description": "Who\u2019s hiding among the bare branches? Who\u2019s splashing in the icy waters? And whose calls can you hear on a chilly winter day? Bundle up and join Prospect Park Alliance for a fun, free birdwatching adventure as we discover the colorful and surprising world of Prospect Park\u2019s winter birds! Inspired by the National Audubon Society\u2019s annual Christmas Bird Count, we\u2019re inviting families to become bird detectives, explore the park, and help count our feathered friends. Since 1900, this beloved tradition has brought people together to observe birds and contribute to research that helps protect them. Every bird counts! RSVP Search for woodpeckers, cardinals, chickadees, ducks, and other birds that spend the winter in Prospect Park. Learn to recognize them by their colors, calls, and behaviors, discover how they find food and shelter during the colder months, and see how many you can spot! Winter Bird Discovery Stations, 12 to 3 pm: Get hands-on with the wonderful world of winter birds! Discover what different birds eat, play bird identification games, and uncover the surprising ways birds stay warm during Brooklyn\u2019s coldest months. Bird Detectives, 12 to 4 pm: Become a bird detective and explore Prospect Park at your own pace! Pick up a bird detective activity sheet and set off with your family to look for birds, listen for their calls, and discover clues about where they find food, shelter, and places to rest. How many birds can you spot? Winter Bird Count Walks, 1 pm and 3 pm: Bundle up and join Alliance Naturalists for a guided birdwatching adventure through Prospect Park! Search for winter birds, learn to recognize them, and help count the birds we spot along the way. Binoculars will be available to borrow. All ages and experience levels are welcome. No birdwatching experience or special equipment is needed. Just bring your curiosity and dress warmly for outdoor activities!",
-    "url": "https://www.prospectpark.org/event/birds-of-a-feather-count-together-a-family-winter-bird-count/2026-12-26/",
-    "image_url": null,
-    "venue": null,
-    "address": null,
-    "category": "outdoor",
-    "tags": [],
-    "start_date": "2026-12-26",
-    "end_date": null,
-    "start_time": "12:00",
-    "end_time": "16:00",
-    "is_free": null,
-    "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
-  },
-  {
-    "id": "prospect-park-concerts-2026-12-26-urban-park-rangers-animal-tracking",
-    "source_id": "prospect-park-concerts",
-    "title": "Urban Park Rangers | Animal Tracking",
-    "description": "Join the Urban Park Rangers for a guided hike focused on beginner wildlife tracking and species identification. Discover how to spot and interpret the subtle clues animals leave behind \u2014 from tracks and trails to feeding signs and habitat patterns. Learn which curious creatures call Prospect Park home and how to read the landscape to find them. The walk departs from outside the Boathouse promptly at 1 pm. Learn more from the event organizer.",
-    "url": "https://www.prospectpark.org/event/urban-park-rangers-animal-tracking/",
-    "image_url": null,
-    "venue": null,
-    "address": null,
-    "category": "outdoor",
-    "tags": [],
-    "start_date": "2026-12-26",
-    "end_date": null,
-    "start_time": "13:00",
-    "end_time": "14:00",
-    "is_free": null,
-    "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-27-sunday-greenmarket-at-bartel-pritchard-square",
@@ -111,7 +35,7 @@
     "end_time": "14:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-27-birds-of-a-feather-count-together-a-family-winter-bird-count",
@@ -130,7 +54,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-28-winter-holiday-clinic",
@@ -149,7 +73,7 @@
     "end_time": "11:50",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-28-sexual-health-mobile-medical-unit",
@@ -168,7 +92,7 @@
     "end_time": "15:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-28-holiday-week-adult-youth-tennis-programs",
@@ -187,7 +111,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-29-winter-holiday-clinic",
@@ -206,7 +130,7 @@
     "end_time": "11:50",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-29-holiday-week-adult-youth-tennis-programs",
@@ -225,7 +149,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-30-wednesday-greenmarket-at-bartel-pritchard-square",
@@ -244,7 +168,7 @@
     "end_time": "14:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-30-winter-holiday-clinic",
@@ -263,7 +187,7 @@
     "end_time": "11:50",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-30-holiday-week-adult-youth-tennis-programs",
@@ -282,7 +206,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-31-winter-corps",
@@ -301,7 +225,7 @@
     "end_time": "13:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-31-sexual-health-mobile-medical-unit",
@@ -320,7 +244,7 @@
     "end_time": "15:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-31-winter-recess-in-prospect-park",
@@ -339,7 +263,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2026-12-31-new-years-eve-celebration-in-prospect-park",
@@ -358,7 +282,7 @@
     "end_time": "22:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-01-winter-recess-in-prospect-park",
@@ -377,7 +301,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-02-greenmarket-at-grand-army-plaza",
@@ -396,7 +320,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-02-introduction-to-birdwatching-outings",
@@ -415,7 +339,7 @@
     "end_time": "12:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-02-winter-recess-in-prospect-park",
@@ -434,7 +358,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-03-birdwatching-first-sunday-outings",
@@ -453,7 +377,7 @@
     "end_time": "13:30",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-03-winter-recess-in-prospect-park",
@@ -472,7 +396,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-03-winter-tea-in-prospect-park",
@@ -491,7 +415,7 @@
     "end_time": "17:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-04-sexual-health-mobile-medical-unit",
@@ -510,7 +434,7 @@
     "end_time": "15:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-06-wednesday-greenmarket-at-bartel-pritchard-square",
@@ -529,7 +453,7 @@
     "end_time": "14:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-07-winter-corps",
@@ -548,7 +472,7 @@
     "end_time": "13:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-07-sexual-health-mobile-medical-unit",
@@ -567,6 +491,82 @@
     "end_time": "15:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-26T08:00:39Z"
+    "last_updated": "2026-12-27T08:00:46Z"
+  },
+  {
+    "id": "prospect-park-concerts-2027-01-08-third-life-ikebana-exhibit",
+    "source_id": "prospect-park-concerts",
+    "title": "Third Life: Ikebana Exhibit",
+    "description": "Join Flower Heart Alliance and Prospect Park Alliance for Third Life, an ikebana exhibition held each January in Prospect Park, made largely from discarded Christmas trees. The title comes from the life of the tree itself: its first life is in the ground, its second is in the homes over the holidays, and its third, before Mulchfest, is as ikebana, the Japanese art of transforming plants into living sculpture. Then, they are mulched and returned to the earth. RSVP For the second edition, over thirty artists from many schools of ikebana shape evergreens from discarded Christmas trees, along with flowers, into individual works and one large collective piece, accompanied by an original soundscape and a live demonstration. Third Life is presented by Flower Heart Alliance in partnership with Prospect Park Alliance, which hosts the exhibition at the Picnic House. The exhibition is part of Tea Arts & Culture\u2019s Odes to Common Things program, with support from the Ikebana Iwaya Fund. Part of Tea Arts & Culture\u2019s Odes to Common Things. Tea Arts & Culture\u2019s programs are made possible by the New York State Council on the Arts with the support of the Office of the Governor and the New York State Legislature. This program is supported, in part, by public funds from the New York City Department of Cultural Affairs in partnership with the City Council.",
+    "url": "https://www.prospectpark.org/event/third-life-ikebana-exhibit/2027-01-08/",
+    "image_url": null,
+    "venue": null,
+    "address": null,
+    "category": "outdoor",
+    "tags": [],
+    "start_date": "2027-01-08",
+    "end_date": null,
+    "start_time": "10:00",
+    "end_time": "17:00",
+    "is_free": null,
+    "price_range": null,
+    "last_updated": "2026-12-27T08:00:46Z"
+  },
+  {
+    "id": "prospect-park-concerts-2027-01-09-greenmarket-at-grand-army-plaza",
+    "source_id": "prospect-park-concerts",
+    "title": "Greenmarket at Grand Army Plaza",
+    "description": "At what other market can you do all your food shopping, sample local wine and explore Brooklyn\u2019s favorite park? Established in 1989, the Grand Army Plaza greenmarket is the flagship Brooklyn market. EBT/Food Stamps and WIC & Senior FMNP coupons accepted year-round. Learn More For a full calendar of events and a list of sellers, visit the GrowNYC website. Learn about all Nutrition Benefit Programs accepted at GrowNYC Markets.",
+    "url": "https://www.prospectpark.org/event/greenmarket-at-grand-army-plaza-2/2027-01-09/",
+    "image_url": null,
+    "venue": null,
+    "address": null,
+    "category": "outdoor",
+    "tags": [],
+    "start_date": "2027-01-09",
+    "end_date": null,
+    "start_time": "08:00",
+    "end_time": "16:00",
+    "is_free": null,
+    "price_range": null,
+    "last_updated": "2026-12-27T08:00:46Z"
+  },
+  {
+    "id": "prospect-park-concerts-2027-01-09-introduction-to-birdwatching-outings",
+    "source_id": "prospect-park-concerts",
+    "title": "Introduction to Birdwatching Outings",
+    "description": "Whether you\u2019re new to birding or looking to build your skills, this introductory outing is a great way to explore Prospect Park and learn about the birds that visit throughout the year. Join a member of the Brooklyn Bird Club to learn birding basics and search for the dozens of species found in the park across all seasons. All ages and experience levels are welcome. No registration is required. Children under 12 must be accompanied by an adult. What to Bring: Binoculars if you have them, comfortable walking shoes, water, and weather-appropriate clothing. A limited number of binoculars will be available to borrow. Please Note: Pets are not permitted on this outing. Depending on attendance, participants may be divided into smaller groups. Outings are held rain or shine unless severe weather makes conditions unsafe. Route Description: This outing moves at a relaxed pace with frequent stops to observe birds. Routes may vary from week to week depending on bird activity and park conditions. Participants can expect paved paths, dirt trails, grassy areas, slight inclines and occasional steps. The group will cover approximately 1.5\u20132 miles. Learn more on the Brooklyn Bird Club website.",
+    "url": "https://www.prospectpark.org/event/introduction-to-birdwatching-outings-3-2/2027-01-09/",
+    "image_url": null,
+    "venue": null,
+    "address": null,
+    "category": "outdoor",
+    "tags": [],
+    "start_date": "2027-01-09",
+    "end_date": null,
+    "start_time": "10:00",
+    "end_time": "12:00",
+    "is_free": null,
+    "price_range": null,
+    "last_updated": "2026-12-27T08:00:46Z"
+  },
+  {
+    "id": "prospect-park-concerts-2027-01-09-mulchfest-in-prospect-park",
+    "source_id": "prospect-park-concerts",
+    "title": "Mulchfest in Prospect Park",
+    "description": "Join Prospect Park Alliance on Saturday, January 9, and Sunday, January 10, for Mulchfest, an annual citywide event! Bring your holiday tree to Prospect Park\u2019s 3rd Street or Park Circle chipping locations to be transformed into environment-friendly mulch that will help nourish the park. Plus, you can even take some home for your own use! Please make sure to remove all decorations from your trees. Visit nyc.gov/parks/mulchfest for more info on citywide Mulchfest events. Interested in volunteering at Mulchfest? Register to help make this annual event a success! Appropriate for teens and adults. Register to volunteer For more information, call (929) 888-6826.",
+    "url": "https://www.prospectpark.org/event/mulchfest-in-prospect-park/2027-01-09/",
+    "image_url": null,
+    "venue": null,
+    "address": null,
+    "category": "outdoor",
+    "tags": [],
+    "start_date": "2027-01-09",
+    "end_date": null,
+    "start_time": "10:00",
+    "end_time": "14:00",
+    "is_free": null,
+    "price_range": null,
+    "last_updated": "2026-12-27T08:00:46Z"
   }
 ]
