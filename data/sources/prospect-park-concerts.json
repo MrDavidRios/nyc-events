@@ -16,83 +16,7 @@
     "end_time": null,
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
-  },
-  {
-    "id": "prospect-park-concerts-2026-12-31-winter-corps",
-    "source_id": "prospect-park-concerts",
-    "title": "Winter Corps",
-    "description": "Join Prospect Park Alliance every Thursday from early December through the end of March for Winter Corps, a special seasonal volunteer program! Volunteers will assist with raking, light shoveling, litter pickup and other landscaping projects throughout the park. The group meets at a different location each week. All volunteers who RSVP will receive a reminder email with that week\u2019s meeting location before the event. Appropriate for adults only. Please watch for last-minute cancellations due to winter weather conditions, including extreme cold and heavy snowfall. Register Today For more information, call (929) 888-6826.",
-    "url": "https://www.prospectpark.org/event/winter-corps-5/2026-12-31/",
-    "image_url": null,
-    "venue": null,
-    "address": null,
-    "category": "outdoor",
-    "tags": [],
-    "start_date": "2026-12-31",
-    "end_date": null,
-    "start_time": "10:00",
-    "end_time": "13:00",
-    "is_free": null,
-    "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
-  },
-  {
-    "id": "prospect-park-concerts-2026-12-31-sexual-health-mobile-medical-unit",
-    "source_id": "prospect-park-concerts",
-    "title": "Sexual Health Mobile Medical Unit",
-    "description": "Prospect Park Alliance is collaborating with NewYork-Presbyterian to offer comprehensive sexual health services in Brooklyn\u2019s backyard at Grand Army Plaza every Thursday from 10 am to 3 pm and every Monday at the Parkside + Ocean Avenue Entrance from 10 am to 3 pm. The NewYork-Presbyterian Sexual Health Mobile Medical Unit is a safe, inclusive space for people to receive high-quality sexual health services. Learn more about the Sexual Health Mobile Medical Unit in Prospect Park or reach out to us at mobilehealth@nyp.org or (929) 923-3543. No insurance or ID is required to receive care. Staffed by a team of NewYork-Presbyterian healthcare providers, the mobile medical unit has an exam room and consult room, and offers routine laboratory testing, vaccinations, and PrEP and PEP medications that lower the risk of HIV infection. Patients can also be connected to social services, benefits enrollment, and local healthcare providers. Other services include sexually transmitted infection (STI) testing, family planning, hepatitis C screening, health education and more. The Sexual Health Mobile Medical Unit is made possible through funding from the Dalio Center for Health Justice and the Division of Community and Population Health at NewYork-Presbyterian, and a grant from the Centers for Disease Control and Prevention.",
-    "url": "https://www.prospectpark.org/event/sexual-health-mobile-medical-unit/2026-12-31/",
-    "image_url": null,
-    "venue": null,
-    "address": null,
-    "category": "outdoor",
-    "tags": [],
-    "start_date": "2026-12-31",
-    "end_date": null,
-    "start_time": "10:00",
-    "end_time": "15:00",
-    "is_free": null,
-    "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
-  },
-  {
-    "id": "prospect-park-concerts-2026-12-31-winter-recess-in-prospect-park",
-    "source_id": "prospect-park-concerts",
-    "title": "Winter Recess in Prospect Park",
-    "description": "Make the most of winter break with a wild adventure in Prospect Park! Who\u2019s hiding beneath the leaves? Which animals are still active in the cold? And how do plants and wildlife survive the winter? Join Prospect Park Alliance for free, family-friendly nature activities and discover a whole new side of Brooklyn\u2019s backyard! Nature Around Us, 12\u20133 pm: Winter is full of surprises! Explore hands-on discovery stations, play nature games, and uncover the secrets of plants and animals during the coldest months. Investigate animal tracks, discover where wildlife finds food and shelter, and learn how trees and other plants prepare for spring. Nature Detectives, 2\u20133 pm: Put your detective skills to the test! Join Alliance Naturalists to investigate the animals in our collection and look for signs of wildlife outdoors. Observe how animals move and behave, discover clues about their habitats, and see what you can uncover about the creatures that share our park. Family Nature Walk, 3\u20134 pm: Bundle up and head outdoors with Alliance Naturalists for a winter adventure! Explore Prospect Park\u2019s trails, search for birds and other wildlife, and discover the surprising signs of life all around us. Every season brings something new to explore! This program departs from the Boathouse promptly at 3 pm. All ages and experience levels are welcome. Dress warmly and bring your curiosity!",
-    "url": "https://www.prospectpark.org/event/winter-recess-in-prospect-park-4/2026-12-31/",
-    "image_url": null,
-    "venue": null,
-    "address": null,
-    "category": "outdoor",
-    "tags": [],
-    "start_date": "2026-12-31",
-    "end_date": null,
-    "start_time": "12:00",
-    "end_time": "16:00",
-    "is_free": null,
-    "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
-  },
-  {
-    "id": "prospect-park-concerts-2026-12-31-new-years-eve-celebration-in-prospect-park",
-    "source_id": "prospect-park-concerts",
-    "title": "New Year's Eve Celebration in Prospect Park",
-    "description": "Prospect Park Alliance, the non-profit organization that sustains Brooklyn\u2019s flagship park, will present Brooklyn\u2019s most spectacular New Year\u2019s Eve Fireworks celebration at the iconic Grand Army Plaza. Join tens of thousands of revelers for this free, 46-year tradition, which includes live entertainment starting at 10 pm, with a magnificent fireworks display at midnight to light up the skies above Prospect Park. RSVP Tickets for this event are recommended but not required and will not be checked at the event. New Year\u2019s Eve in Prospect Park is made possible in part by support from New York University, The Brook and media partner VisitBrooklyn.com.",
-    "url": "https://www.prospectpark.org/event/new-years-eve-fireworks-in-prospect-park-3/",
-    "image_url": null,
-    "venue": null,
-    "address": null,
-    "category": "outdoor",
-    "tags": [],
-    "start_date": "2026-12-31",
-    "end_date": null,
-    "start_time": "22:00",
-    "end_time": "22:00",
-    "is_free": null,
-    "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-01-winter-recess-in-prospect-park",
@@ -111,7 +35,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-02-greenmarket-at-grand-army-plaza",
@@ -130,7 +54,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-02-introduction-to-birdwatching-outings",
@@ -149,7 +73,7 @@
     "end_time": "12:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-02-winter-recess-in-prospect-park",
@@ -168,7 +92,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-03-birdwatching-first-sunday-outings",
@@ -187,7 +111,7 @@
     "end_time": "13:30",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-03-winter-recess-in-prospect-park",
@@ -206,7 +130,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-03-winter-tea-in-prospect-park",
@@ -225,7 +149,7 @@
     "end_time": "17:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-04-sexual-health-mobile-medical-unit",
@@ -244,7 +168,7 @@
     "end_time": "15:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-06-wednesday-greenmarket-at-bartel-pritchard-square",
@@ -263,7 +187,7 @@
     "end_time": "14:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-07-winter-corps",
@@ -282,7 +206,7 @@
     "end_time": "13:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-07-sexual-health-mobile-medical-unit",
@@ -301,7 +225,7 @@
     "end_time": "15:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-08-third-life-ikebana-exhibit",
@@ -320,7 +244,7 @@
     "end_time": "17:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-09-greenmarket-at-grand-army-plaza",
@@ -339,7 +263,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-09-introduction-to-birdwatching-outings",
@@ -358,7 +282,7 @@
     "end_time": "12:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-09-mulchfest-in-prospect-park",
@@ -377,7 +301,7 @@
     "end_time": "14:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-09-third-life-ikebana-exhibit",
@@ -396,7 +320,7 @@
     "end_time": "17:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-10-mulchfest-in-prospect-park",
@@ -415,7 +339,7 @@
     "end_time": "14:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-10-third-life-ikebana-exhibit",
@@ -434,7 +358,7 @@
     "end_time": "17:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-11-sexual-health-mobile-medical-unit",
@@ -453,7 +377,7 @@
     "end_time": "15:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-13-wednesday-greenmarket-at-bartel-pritchard-square",
@@ -472,7 +396,7 @@
     "end_time": "14:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-14-winter-corps",
@@ -491,7 +415,7 @@
     "end_time": "13:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-14-sexual-health-mobile-medical-unit",
@@ -510,7 +434,7 @@
     "end_time": "15:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-16-nycruns-frozen-pigeon-5k",
@@ -529,7 +453,7 @@
     "end_time": "11:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-16-greenmarket-at-grand-army-plaza",
@@ -548,7 +472,7 @@
     "end_time": "16:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
   },
   {
     "id": "prospect-park-concerts-2027-01-16-introduction-to-birdwatching-outings",
@@ -567,6 +491,82 @@
     "end_time": "12:00",
     "is_free": null,
     "price_range": null,
-    "last_updated": "2026-12-31T08:50:52Z"
+    "last_updated": "2027-01-01T09:04:30Z"
+  },
+  {
+    "id": "prospect-park-concerts-2027-01-18-sexual-health-mobile-medical-unit",
+    "source_id": "prospect-park-concerts",
+    "title": "Sexual Health Mobile Medical Unit",
+    "description": "Prospect Park Alliance is collaborating with NewYork-Presbyterian to offer comprehensive sexual health services in Brooklyn\u2019s backyard at Grand Army Plaza every Thursday from 10 am to 3 pm and every Monday at the Parkside + Ocean Avenue Entrance from 10 am to 3 pm. The NewYork-Presbyterian Sexual Health Mobile Medical Unit is a safe, inclusive space for people to receive high-quality sexual health services. Learn more about the Sexual Health Mobile Medical Unit in Prospect Park or reach out to us at mobilehealth@nyp.org or (929) 923-3543. No insurance or ID is required to receive care. Staffed by a team of NewYork-Presbyterian healthcare providers, the mobile medical unit has an exam room and consult room, and offers routine laboratory testing, vaccinations, and PrEP and PEP medications that lower the risk of HIV infection. Patients can also be connected to social services, benefits enrollment, and local healthcare providers. Other services include sexually transmitted infection (STI) testing, family planning, hepatitis C screening, health education and more. Learn more about the Sexual Health Mobile Medical Unit in Prospect Park or reach out to us at mobilehealth@nyp.org. No insurance or ID is required to receive care. The Sexual Health Mobile Medical Unit is made possible through funding from the Dalio Center for Health Justice and the Division of Community and Population Health at NewYork-Presbyterian, and a grant from the Centers for Disease Control and Prevention. Events are subject to change, please check the NYP website for up-to-date information.",
+    "url": "https://www.prospectpark.org/event/sexual-health-mobile-medical-unit-2/2027-01-18/",
+    "image_url": null,
+    "venue": null,
+    "address": null,
+    "category": "outdoor",
+    "tags": [],
+    "start_date": "2027-01-18",
+    "end_date": null,
+    "start_time": "10:00",
+    "end_time": "15:00",
+    "is_free": null,
+    "price_range": null,
+    "last_updated": "2027-01-01T09:04:30Z"
+  },
+  {
+    "id": "prospect-park-concerts-2027-01-18-martin-luther-king-jr-day-school-holiday-in-prospect-park",
+    "source_id": "prospect-park-concerts",
+    "title": "Martin Luther King Jr. Day School Holiday in Prospect Park",
+    "description": "Join Prospect Park Alliance at the Prospect Park Audubon Center, LeFrak Center at Lakeside and the Tennis Center for the Martin Luther King Jr. Day School Holiday in Prospect Park! Nature Exploration, 12\u20134 PM Prospect Park Audubon Center, Free: prospectpark.org/audubon Make the most of winter break with a wild adventure in Prospect Park! Who\u2019s hiding beneath the leaves? Which animals are still active in the cold? And how do plants and wildlife survive the winter? Join Prospect Park Alliance for free, family-friendly nature activities and discover a whole new side of Brooklyn\u2019s backyard! All ages and experience levels are welcome. Dress warmly and bring your curiosity! Nature Around Us, 12\u20133 pm: Winter is full of surprises! Explore hands-on discovery stations, play nature games, and uncover the secrets of plants and animals during the coldest months. Investigate animal tracks, discover where wildlife finds food and shelter, and learn how trees and other plants prepare for spring. Nature Detectives, 2\u20133 pm: Put your detective skills to the test! Join Alliance Naturalists to investigate the animals in our collection and look for signs of wildlife outdoors. Observe how animals move and behave, discover clues about their habitats, and see what you can uncover about the creatures that share our park. Family Nature Walk, 3\u20134 pm: Bundle up and head outdoors with Alliance Naturalists for a winter adventure! Explore Prospect Park\u2019s trails, search for birds and other wildlife, and discover the surprising signs of life all around us. Every season brings something new to explore! This program departs from the Boathouse promptly at 3 pm. Martin Luther King Jr. Day Holiday Tennis Program, 1\u20134 PM Prospect Park Tennis Center, Registration Required, $85: prospectpark.org/tennis Geared for both adults and youth, this popular Prospect Park Tennis Center clinic features a fast-paced station drill that focuses on specific skills, including serve & volley, ground strokes, approach shots and offense/defense strategies. Registration information coming soon. New to Prospect Park Tennis Center? Create a profile now. Holiday Pricing at LeFrak Center at Lakeside Skating LeFrak Center at Lakeside, Prices vary: lakeside.prospectpark.org Public sessions are open to skaters of all ages. Come with your friends, family or just enjoy the session on your own, and circle the ice while listening to the latest pop tunes. It\u2019s a great time for skaters of all ages and experience. Enjoy special holiday pricing on January 18 for Martin Luther King Jr. Day.",
+    "url": "https://www.prospectpark.org/event/martin-luther-king-jr-day-school-holiday-in-prospect-park-4/",
+    "image_url": null,
+    "venue": null,
+    "address": null,
+    "category": "outdoor",
+    "tags": [],
+    "start_date": "2027-01-18",
+    "end_date": null,
+    "start_time": "12:00",
+    "end_time": "16:45",
+    "is_free": null,
+    "price_range": null,
+    "last_updated": "2027-01-01T09:04:30Z"
+  },
+  {
+    "id": "prospect-park-concerts-2027-01-18-martin-luther-king-jr-day-tennis-program",
+    "source_id": "prospect-park-concerts",
+    "title": "Martin Luther King Jr. Day Tennis Program",
+    "description": "Start 2027 out strong on Monday, January 18, at the Prospect Park Tennis Center! The Martin Luther King Jr. Day Program features fast-paced station drills for adults and youth, focusing on specific skills including serving, volleying, groundstrokes, approach shots and offensive and defensive strategies. Build your game fundamentals and take your tennis skills to the next level! Registration information coming soon. New to Prospect Park Tennis Center? Create a profile now.",
+    "url": "https://www.prospectpark.org/event/martin-luther-king-jr-day-tennis-program-2/",
+    "image_url": null,
+    "venue": null,
+    "address": null,
+    "category": "outdoor",
+    "tags": [],
+    "start_date": "2027-01-18",
+    "end_date": null,
+    "start_time": "13:00",
+    "end_time": "16:00",
+    "is_free": null,
+    "price_range": null,
+    "last_updated": "2027-01-01T09:04:30Z"
+  },
+  {
+    "id": "prospect-park-concerts-2027-01-20-wednesday-greenmarket-at-bartel-pritchard-square",
+    "source_id": "prospect-park-concerts",
+    "title": "Wednesday Greenmarket at Bartel-Pritchard Square",
+    "description": "Nestled inside Prospect Park\u2019s tree-shaded southwest corner, this much-loved market is where South Slope and Windsor Terrace residents stock up on locally grown staples. The offerings range from a selection of vegetables, fruits, baked goods, plants and flowers to fresh-caught fish and organic baked goods. Learn More For a full calendar of events and a list of sellers, visit the GrowNYC website. Learn about all Nutrition Benefit Programs accepted at GrowNYC Markets",
+    "url": "https://www.prospectpark.org/event/wednesday-greenmarket-at-bartel-pritchard-square/2027-01-20/",
+    "image_url": null,
+    "venue": null,
+    "address": null,
+    "category": "outdoor",
+    "tags": [],
+    "start_date": "2027-01-20",
+    "end_date": null,
+    "start_time": "08:00",
+    "end_time": "14:00",
+    "is_free": null,
+    "price_range": null,
+    "last_updated": "2027-01-01T09:04:30Z"
   }
 ]
